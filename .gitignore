@@ -1,0 +1,7 @@
+.tools/
+dist/
+src/**/bin/
+src/**/obj/
+*.user
+*.log
+收款码/
