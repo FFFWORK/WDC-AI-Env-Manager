@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>AIEnvManager2612</AssemblyName>
+    <RootNamespace>DevEnvManager</RootNamespace>
+    <Version>26.12.0</Version>
+    <AssemblyTitle>WDC AI环境管家 26.12</AssemblyTitle>
+    <Product>WDC AI环境管家 26.12</Product>
+    <Description>Windows Developer Config 前端：本机版本检测、更新检测、安装与工具目录迁移</Description>
+    <Company>SHdesign</Company>
+    <Copyright>Copyright © 2026 SHdesign</Copyright>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\wechat-pay.png" />
+    <Resource Include="Assets\alipay-pay.png" />
+  </ItemGroup>
+
+</Project>
